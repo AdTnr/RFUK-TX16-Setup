@@ -1,0 +1,33 @@
+Labels:
+  "Favorites":
+  "HELI":
+  "Radiomaster":
+  "HELIS":
+Sort: 1
+Models:
+  model1.yml:
+    hash: "e2a00000ec5ab25c"
+    name: "S2 MAX"
+    mod0id: 2
+    mod1id: 1
+    mod1type: 5
+    labels: "HELI,Radiomaster,HELIS"
+    bitmap: "GOOSKY RS7.png"
+    lastopen: 1752319205
+  model2.yml:
+    hash: "9a760000da5a0a8c"
+    name: "RS7 ORANGE"
+    mod0id: 1
+    mod0type: 5
+    labels: "Favorites"
+    bitmap: "bk.png"
+    lastopen: 1750959125
+  model3.yml:
+    hash: "65af00005e5b0575"
+    name: ">Rotorflight"
+    mod0id: 2
+    mod1type: 5
+    labels: "Radiomaster,HELIS"
+    bitmap: "04649_x10.png"
+    lastopen: 1752321034
+

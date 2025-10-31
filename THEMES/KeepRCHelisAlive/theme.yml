@@ -1,0 +1,17 @@
+---
+summary: 
+   name: "Keep RC Helis Alive"
+   author: "Bert Kammerer"
+   info: "Keep RC Helis Alive Basic Theme"
+colors: 
+   PRIMARY1: 0x000000
+   PRIMARY2: 0xF8FCF8
+   PRIMARY3: 0x000000
+   SECONDARY1: 0x000000
+   SECONDARY2: 0xC8CCC8
+   SECONDARY3: 0xE0E4E0
+   FOCUS: 0xC00000
+   EDIT: 0xD04818
+   ACTIVE: 0x40E838
+   WARNING: 0xE00000
+   DISABLED: 0xE0E4E0

@@ -1,0 +1,17 @@
+---
+summary: 
+   name: "RCVR USA"
+   author: "RCVR(rcvideoreviews.com)"
+   info: "RCVR USA Patriotic"
+colors: 
+   PRIMARY1: 0x3030C8
+   PRIMARY2: 0xF8FCF8
+   PRIMARY3: 0xB8B8B8
+   SECONDARY1: 0x000000
+   SECONDARY2: 0xF8FCF8
+   SECONDARY3: 0xF8FCF8
+   FOCUS: 0x0020D0
+   EDIT: 0x404440
+   ACTIVE: 0xB8B8B8
+   WARNING: 0xE83030
+   DISABLED: 0xB8B8B8
